@@ -1,0 +1,81 @@
+/* Ümumi body dizayn */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    /* Gradient fon */
+    background: linear-gradient(135deg, #667eea, #764ba2);
+
+    height: 100vh;
+
+    /* Ortaya gətirmək */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login qutusu */
+.login-box {
+    width: 320px;
+    padding: 30px;
+    background: white;
+    text-align: center;
+    border-radius: 12px;
+
+    /* Kölgə effekti */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Başlıq */
+.login-box h2 {
+    margin-bottom: 20px;
+}
+
+/* Input sahələri */
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    font-size: 14px;
+}
+
+/* Input focus effekti */
+.login-box input:focus {
+    border-color: #667eea;
+    outline: none;
+}
+
+/* Button */
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+
+    background: #667eea;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Hover effekti */
+.login-box button:hover {
+    background: #5a67d8;
+}
+
+/* Mesaj (login nəticəsi) */
+#message {
+    margin-top: 15px;
+    font-size: 14px;
+    color: red;
+}
